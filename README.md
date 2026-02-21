@@ -69,13 +69,15 @@ Total processed computations: 10,000 × 24 grid cells
 
 ## Performance Results
 
-  Threads      Execution Time (seconds)
-  ------------ --------------------------
-  1 (Serial)   0.522
-  2            0.318
-  4            0.242
-  8            0.191
-  12           0.179
+  1 thread (Serial)     0.522
+
+  2 thread (Parallel)   0.318
+
+  4 thread (Parallel)   0.242
+
+  8 thread (Parallel)   0.191
+
+  12 thread (Parallel)  0.179
 
 ------------------------------------------------------------------------
 
