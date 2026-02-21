@@ -17,22 +17,22 @@ scalability.
 
 ## Objectives
 
--   Implement serial and parallel (OpenMP) versions in C\
--   Compute average temperature, humidity, and pressure for each hour\
--   Measure execution time of both implementations\
--   Calculate performance speedup\
+-   Implement serial and parallel (OpenMP) versions in C
+-   Compute average temperature, humidity, and pressure for each hour
+-   Measure execution time of both implementations
+-   Calculate performance speedup
 -   Analyze scalability with increasing thread count
 
 ------------------------------------------------------------------------
 
 ## Dataset Description
 
--   Synthetic CSV dataset\
--   10,000 grid cells\
--   24 hourly timesteps\
+-   Synthetic CSV dataset
+-   10,000 grid cells
+-   24 hourly timesteps
 -   Each record contains:
-    -   Temperature (°C)\
-    -   Humidity (%)\
+    -   Temperature (°C)
+    -   Humidity (%)
     -   Pressure (hPa)
 
 Total processed computations: 10,000 × 24 grid cells
@@ -41,9 +41,9 @@ Total processed computations: 10,000 × 24 grid cells
 
 ## Technologies Used
 
--   C Programming Language\
--   OpenMP for parallelization\
--   Standard Libraries: stdio.h, stdlib.h, math.h, time.h\
+-   C Programming Language
+-   OpenMP for parallelization
+-   Standard Libraries: stdio.h, stdlib.h, math.h, time.h
 -   Multi-core CPU processing
 
 ------------------------------------------------------------------------
@@ -52,32 +52,32 @@ Total processed computations: 10,000 × 24 grid cells
 
 ### Serial Version
 
--   Reads CSV file line by line\
--   Processes all grid cells sequentially\
--   Uses clock() for execution time measurement\
+-   Reads CSV file line by line
+-   Processes all grid cells sequentially
+-   Uses clock() for execution time measurement
 -   Single-threaded execution
 
 ### Parallel Version
 
--   Uses #pragma omp parallel for\
--   Uses reduction clause for safe accumulation\
--   Workload divided across multiple threads\
--   Uses omp_get_wtime() for accurate timing\
+-   Uses #pragma omp parallel for
+-   Uses reduction clause for safe accumulation
+-   Workload divided across multiple threads
+-   Uses omp_get_wtime() for accurate timing
 -   Scalable with thread count
 
 ------------------------------------------------------------------------
 
 ## Performance Results
 
-  1 thread (Serial)     0.522
+  1 thread (Serial)     0.522s
 
-  2 thread (Parallel)   0.318
+  2 thread (Parallel)   0.318s
 
-  4 thread (Parallel)   0.242
+  4 thread (Parallel)   0.242s
 
-  8 thread (Parallel)   0.191
+  8 thread (Parallel)   0.191s
 
-  12 thread (Parallel)  0.179
+  12 thread (Parallel)  0.179s
 
 ------------------------------------------------------------------------
 
