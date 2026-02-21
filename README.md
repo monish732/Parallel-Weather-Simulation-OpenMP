@@ -102,10 +102,10 @@ set OMP_NUM_THREADS=8      # Windows
 
 ## Applications
 
--   Climate modeling\
--   Real-time weather forecasting\
--   Environmental monitoring\
--   Smart city systems\
+-   Climate modeling
+-   Real-time weather forecasting
+-   Environmental monitoring
+-   Smart city systems
 -   Large-scale scientific simulations
 
 ------------------------------------------------------------------------
